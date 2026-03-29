@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h2>Лабораторна робота 3</h2>
+
+    <table border ="1" cellpadding="8">
+
+    <tr><th>Завдання</th><th></th><th>Результат</th></tr>
+
+    <tr>
+    <td>1. Поточна дата</td>
+    <td><button onclick="show1()">Виконати</button></td>
+    <td id="r1"></td>
+    </tr>
+
+    <tr>
+    <td>2. День тижня</td>
+    <td><button onclick="show2()">Виконати</button></td>
+    <td id="r2"></td>
+    </tr>
+
+    <tr>
+    <td>3. N днів назад</td>
+    <td>
+    <input id="daysAgo" placeholder="дні">
+    <button onclick="show3()">OK</button>
+    </td>
+    <td id="r3"></td>
+    </tr>
+
+    <tr>
+    <td>4. Останній день місяця</td>
+    <td>
+    <input id="year" placeholder="рік">
+    <input id="month" placeholder="місяць">
+    <button onclick="show4()">OK</button>
+    </td>
+    <td id="r4"></td>
+    </tr>
+
+    <tr>
+    <td>5. Секунди</td>
+    <td><button onclick="show5()">OK</button></td>
+    <td id="r5"></td>
+    </tr>
+
+    <tr>
+    <td>6. Формат ДД.ММ.РРРР</td>
+    <td><button onclick="show6()">OK</button></td>
+    <td id="r6"></td>
+    </tr>
+
+    <tr>
+    <td>7. Різниця дат</td>
+    <td>
+    <input id="d1" type="date">
+    <input id="d2" type="date">
+    <button onclick="show7()">OK</button>
+    </td>
+    <td id="r7"></td>
+    </tr>
+
+    <tr>
+    <td>8. formatDate</td>
+    <td><button onclick="show8()">OK</button></td>
+    <td id="r8"></td>
+    </tr>
+
+    <tr>
+    <td>9. Рядок → Date</td>
+    <td>
+    <input id="dateStr" placeholder="2024-01-01">
+    <button onclick="show9()">OK</button>
+    </td>
+    <td id="r9"></td>
+    </tr>
+
+    <tr>
+    <td>10. Мова (uk, en)</td>
+    <td>
+    <input id="lang" placeholder="uk">
+    <button onclick="show10()">OK</button>
+    </td>
+    <td id="r10"></td>
+    </tr>
+
+    </table>
+
+    <script src="lab3_lib.js"></script>
+    <script src="lab3.js"></script>
+</body>
+</html>
